@@ -15,12 +15,16 @@ is a simple inventory of wearables:
 - find a pair fast: filter by color, length, season or occasion
 - small stats: most worn, never worn, oldest
 
-## Status
-
-Idea only. No code yet. The name is Indonesian-flavored for "costume" (kostum).
-
 ## License
 
 MIT, see `LICENSE`.
 
 Built with AI assistance. Not everything by Irvan.
+
+
+## Roadmap
+
+### Status
+
+
+Idea only. No code yet. The name is Indonesian-flavored for "costume" (kostum).
