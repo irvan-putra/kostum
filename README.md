@@ -24,7 +24,7 @@ Idea only. No code yet. The name is Indonesian-flavored for "costume" (kostum).
 
 ## License
 
-MIT, see `LICENSE`.
+AGPL-3.0, see `LICENSE`.
 
 Built with AI assistance. Not everything by Irvan.
 
